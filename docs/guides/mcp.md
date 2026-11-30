@@ -12,8 +12,9 @@ The MCP address is `https://YOUR_APP_HOST/mcp`. Replace `YOUR_APP_HOST` with
 your app's host. Open **MCP** in the TradeJS sidebar to find the address
 and view your connections.
 
-The local stable release `3.1.28` does not include MCP. Use an existing
-TradeJS server with MCP enabled and an account on that server.
+The stable release `3.1.30` includes MCP. You need a running TradeJS server
+with MCP enabled and an account on that server. For a new local project,
+follow the [installation guide](../getting-started/installation).
 
 ## Connect Codex
 

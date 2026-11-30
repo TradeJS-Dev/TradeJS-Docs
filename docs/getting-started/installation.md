@@ -4,7 +4,7 @@ title: Install TradeJS for TypeScript Algorithmic Trading
 description: 'Install TradeJS with create-tradejs or add its public npm packages to an existing TypeScript project, including the required Node.js and Docker setup.'
 ---
 
-The installer uses the current stable TradeJS release on npm, `3.1.28`.
+The installer uses the current stable TradeJS release on npm, `3.1.30`.
 
 ## Requirements
 
