@@ -59,11 +59,15 @@ $strategy-forward-start MarketFlushReversal
 The canonical skill source lives in the TradeJS framework repository. Every
 official TradeJS skill is included in one SHA-256 manifest; generated Projects
 must not maintain independent copies. Update the complete official snapshot
-only through an explicitly selected `create-tradejs` version:
+only through an explicitly selected `create-tradejs` version. Run this command
+from the existing project directory to install the stable skill bundle:
 
 ```bash
-npx create-tradejs@3.1.28 --update-skills .
+npx create-tradejs@3.1.30 --update-skills .
 ```
+
+After a successful update, `.codex/skills` includes `strategy-research`,
+`tradejs-docs`, and `tradejs-mcp`.
 
 The updater preserves unrelated custom skills and rejects changes to an
 already managed file. When a release first brings an existing official skill
