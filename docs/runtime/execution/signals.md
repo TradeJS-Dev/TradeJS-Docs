@@ -3,10 +3,14 @@ sidebar_position: 9
 title: How Live Signals Work
 ---
 
-The TradeJS server starts signal evaluation when its app container starts.
-It watches the configured deployments and evaluates their strategies after
-candle close. Open **Strategies** to see strategy status, or open a chart to
-inspect recorded signals.
+The standard TradeJS Project container automatically starts the signal
+process alongside the web app. If you start the web app separately with
+`tradejs-app start`, configure a separate signal process in your
+[production setup](../../operations/production-runbook#self-hosted-deployment-model).
+
+The signal process evaluates strategies in the configured deployments after
+candle close. Open **Strategies** to see the latest cycle, or open a chart
+to inspect recorded signals.
 
 A local installation with `npx create-tradejs` opens the app for backtesting.
 For live-market evaluation, follow the
