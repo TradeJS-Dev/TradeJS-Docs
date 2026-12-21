@@ -31,10 +31,16 @@ export default defineConfig(basePreset, {
 
 ## Как наблюдать за рынком PredictAsiaX
 
-Для локальной версии `@tradejs/plugin-predictasiax` 0.1.0 нужны сборка TradeJS
-с поддержкой `CollectorIO.supportsPathId` и архив PostgreSQL. Если у вас есть
-архив пакета, выполните `yarn add @tradejs/plugin-predictasiax@file:./tradejs-plugin-predictasiax-0.1.0.tgz`
-в тестовом проекте. Добавьте `'@tradejs/plugin-predictasiax'` в массив
+Нужны архив PostgreSQL и TradeJS версии `3.1.31-beta.358` или новее с поддержкой
+`CollectorIO.supportsPathId`. Эта возможность позволяет сборщику подставлять
+идентификатор рынка в адрес запроса. Обновления одного пакета `@tradejs/types`
+недостаточно.
+
+```sh
+yarn add @tradejs/plugin-predictasiax@0.1.0
+```
+
+Добавьте `'@tradejs/plugin-predictasiax'` в массив
 `dataProviders` файла `tradejs.config.ts`. В этом массиве допустимы только
 имена пакетов. Поставщик данных экспортирует `dataProviderEntries`.
 
@@ -51,4 +57,6 @@ export default defineConfig(basePreset, {
 только в диагностическом режиме. Все три набора работают в режиме наблюдения
 `observe` и не влияют на торговые решения.
 
-При показе данных указывайте источник [PredictAsiaX](https://docs.predictasiax.com/api-terms).
+В [репозитории плагина](https://github.com/TradeJS-Dev/TradeJS-Plugin-PredictAsiaX/blob/main/README.ru.md)
+есть пример настройки. При показе данных указывайте источник
+[PredictAsiaX](https://docs.predictasiax.com/api-terms).

@@ -41,12 +41,17 @@ Plugin entries can be:
 
 ## Observe a PredictAsiaX market
 
-The local preview of `@tradejs/plugin-predictasiax` 0.1.0 requires a TradeJS
-build with `CollectorIO.supportsPathId` and a PostgreSQL archive. If you have
-the package archive, run `yarn add @tradejs/plugin-predictasiax@file:./tradejs-plugin-predictasiax-0.1.0.tgz`
-in a test project. Add `'@tradejs/plugin-predictasiax'` to the `dataProviders`
-array in `tradejs.config.ts`. This array accepts package names only. A data
-provider exports `dataProviderEntries`.
+Use a PostgreSQL archive and TradeJS `3.1.31-beta.358` or later with
+`CollectorIO.supportsPathId`. This lets the collector insert the market ID
+into the request URL. Upgrading only `@tradejs/types` is insufficient.
+
+```sh
+yarn add @tradejs/plugin-predictasiax@0.1.0
+```
+
+Add `'@tradejs/plugin-predictasiax'` to the `dataProviders` array in
+`tradejs.config.ts`. This array accepts package names only. A data provider
+exports `dataProviderEntries`.
 
 Choose a binary market by ID. Verify its question, settlement rules and event
 time. Use the package's `createObserveInputs` to build the strategy's
@@ -59,7 +64,9 @@ A one-sided book yields no midpoint. Price history and candles loaded by
 `data:backfill` are available in diagnostic mode only. All three datasets
 use `observe` and leave trading decisions unchanged.
 
-Credit [PredictAsiaX](https://docs.predictasiax.com/api-terms) when displaying data.
+See the [plugin example](https://github.com/TradeJS-Dev/TradeJS-Plugin-PredictAsiaX#choose-the-outcome)
+for the configuration. Credit [PredictAsiaX](https://docs.predictasiax.com/api-terms)
+when displaying data.
 
 ## Import Rule
 
